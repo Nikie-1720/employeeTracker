@@ -1,6 +1,7 @@
-System
+EMPLOYEE LEAVE TRACKER 
 📌 Project Overview
-The Employee Leave Tracker System is a web-based application that helps organizations manage employee leave requests efficiently.
+The Employee Leave Tracker System is a web-based application
+that helps organizations manage employee leave requests efficiently.
 It allows employees to register, log in, and track leave information through a simple dashboard.
 This project demonstrates the implementation of Java Servlets, JSP, and database connectivity for building a basic employee management system.
 🚀 Features
